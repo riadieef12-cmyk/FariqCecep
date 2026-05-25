@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home IoT Panel",
+  "description": "Control panel for ESP32/ESP8266 IoT device with 4 relay switches, DHT11/DHT22 sensor feeds, speech-to-text control, and detailed activity logging.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
